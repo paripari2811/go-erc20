@@ -1,0 +1,22 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+go-erc20
+
+# Test binary
+*.test
+
+# Output
+*.out
+
+# IDE
+.idea/
+
+# Dependency directories
+vendor/
+
+# Claude Code
+.claude/
